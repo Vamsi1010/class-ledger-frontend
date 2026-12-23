@@ -1,0 +1,8 @@
+runtime/
+node_modules/
+dist/
+target/
+data/
+.env*
+.idea/
+*.log
